@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I'm Sorry 💝</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<style>
+    *{
+        box-sizing:border-box;
+    }
+
+    body{
+        margin:0;
+        min-height:100vh;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+        font-family:'Segoe UI', sans-serif;
+        padding:15px;
+    }
+
+    .card{
+        width:100%;
+        max-width:380px;
+        background:white;
+        padding:22px;
+        border-radius:22px;
+        text-align:center;
+        box-shadow:0 10px 25px rgba(0,0,0,0.2);
+        animation: pop 0.8s ease;
+    }
+
+    @keyframes pop{
+        from{transform:scale(0.8); opacity:0;}
+        to{transform:scale(1); opacity:1;}
+    }
+
+    .squirrel{
+        font-size:85px;
+        animation: nod 2s infinite ease-in-out;
+    }
+
+    @keyframes nod{
+        0%,100%{transform:rotate(0deg);}
+        50%{transform:rotate(6deg);}
+    }
+
+    h2{
+        margin:10px 0;
+        color:#ff5e78;
+        font-size:22px;
+    }
+
+    p{
+        font-size:15px;
+        color:#555;
+        line-height:1.6;
+    }
+
+    button{
+        margin-top:18px;
+        width:100%;
+        padding:14px;
+        border:none;
+        border-radius:30px;
+        background:#ff5e78;
+        color:white;
+        font-size:16px;
+        cursor:pointer;
+    }
+
+    button:active{
+        transform:scale(0.97);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="squirrel">🐿️</div>
+    <h2>I'm Really Sorry</h2>
+
+    <p id="msg">
+        I received your beautiful coding gift 💻🎁  
+        and my little squirrel heart truly loved it…  
+        I'm sorry I didn’t respond properly 🤍
+    </p>
+
+    <button onclick="changeMessage()">Forgive Me?</button>
+</div>
+
+<script>
+function changeMessage(){
+    document.getElementById("msg").innerHTML =
+    "<b>Bhaalu…</b><br><br>" +
+    "I am deeply sorry 😔<br>" +
+    "I really didn’t mean to act like that. " +
+    "I thought we were in a fun mode, so I was just playing with you a little 🤍<br><br>" +
+    "I can’t love anyone the way I do to you. " +
+    "Please aese gussa mat hoye apni squirrel se… " +
+    "usse bilkul acha nahi lagta hai 🐿️💔<br><br>" +
+    "You are my only bestie, my bhaalu. " +
+    "Please maaf kar dijiye humari iss galti ko 🙏<br><br>" +
+    "<b>I love you so much 🤍</b>";
+}
+</script>
+
+</body>
+</html>
